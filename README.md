@@ -7,6 +7,7 @@
 <p align="center">
   <a href="mailto:zechuanlu7@gmail.com"><img src="https://img.shields.io/badge/Email-zechuanlu7%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
   <a href="https://arthur-lu-website.vercel.app"><img src="https://img.shields.io/badge/Website-Arthur%20Lu-1F2328?style=flat-square&logo=vercel&logoColor=white" alt="Website"></a>
+  <a href="https://www.kaggle.com/zechuanlu"><img src="https://img.shields.io/badge/Kaggle-1x%20Bronze-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle"></a>
 </p>
 
 ## About
