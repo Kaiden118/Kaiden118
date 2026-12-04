@@ -38,8 +38,12 @@ Adapted OnePose++ into a multi-sensor pipeline for estimating an object's 3D pos
 
 ## Publications
 
-- **Lu, Z.,** Huang, M., & He, X. CMCD: Conditional Diffusion Model for Medical Image Modality Translation. International Conference on Neural Information Processing (ICONIP), 2026 (accepted). [Code](https://github.com/Kaiden118/Cross-Modality-Conditional-Diffusion-Model)
+- **Lu, Z.,** Huang, M., & He, X. CMCD: Conditional Diffusion Model for Medical Image Modality Translation. International Conference on Neural Information Processing (ICONIP), 2026. [Code](https://github.com/Kaiden118/Cross-Modality-Conditional-Diffusion-Model)
 - Fan, S., **Lu, Z.,** Yan, Z., & Hu, L. [Interactions of Three Berberine Mid-Chain Fatty Acid Salts with Bovine Serum Albumin (BSA): Spectroscopic Analysis and Molecular Docking](https://doi.org/10.1016/j.ijbiomac.2024.133370). International Journal of Biological Macromolecules, 274, 133370, 2024.
+
+## Honors & Competitions
+
+- **Kaggle Bronze Medal** — [ARC Prize 2026 - ARC-AGI-2](https://www.kaggle.com/competitions/arc-prize-2026-arc-agi-2) (Top 9%, Rank 314 / 3,543 teams), 2026.
 
 ## Technical Skills
 
