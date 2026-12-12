@@ -25,6 +25,12 @@ Checks what **LLM agents** claim about the medical image classifiers they build,
 
 `Python` `PyTorch` `LLM Agents` `Computer Vision` `Medical Imaging`
 
+### [SCOPE-MRI | Shot-Grouped Conformal Physics-Aligned Evaluation for MRI Reconstruction](https://github.com/Kaiden118/Shot-Grouped-Conformal-Physics-Aligned-Evaluation-for-MRI-Reconstruction)
+
+Built a ground-truth-free evaluation, per-case solver selection, and conformal abstention framework for accelerated multi-coil MRI under motion, combining **TV-anchored pose alignment**, **shot-grouped mid-band SNR-weighted holdout risk**, and **unobservable-subspace SCRC gating**. On **210 multi-regime fastMRI knee scans** with **fastMRI+ lesion ROIs**, it outperformed all ground-truth-free selectors across 10 heterogeneous solvers including `VarNet` and `MoDL` (**0.7720 SSIM**, **31.03 dB PSNR**, **0.7976 lesion ROI SSIM** vs. **0.7554** random holdout and **0.7630** full-DC), and separated real in-vivo motion scans on zero-shot **0.3T M4Raw brain MRI** (**0.7667** vs. **0.6021** holdout risk).
+
+`Python` `PyTorch` `MRI Reconstruction` `Conformal Prediction` `Medical Imaging`
+
 ### [CMCD | Cross-Modality Conditional Diffusion Model](https://github.com/Kaiden118/Cross-Modality-Conditional-Diffusion-Model)
 
 Developed a PyTorch conditional diffusion model for bidirectional **T1/T2 MRI translation**, combining anatomy-consistent structural guidance, cross-attention, classifier-free guidance, and a composite MSE + L1 + SSIM objective. Achieved up to **0.90 SSIM**, **27.5 dB PSNR**, and **0.986 NCC**, with an open-source training and inference pipeline.
@@ -39,7 +45,7 @@ Adapted OnePose++ into a multi-sensor pipeline for estimating an object's 3D pos
 
 ## Publications
 
-- **Lu, Z.,** Huang, M., & He, X. CMCD: Conditional Diffusion Model for Medical Image Modality Translation. International Conference on Neural Information Processing (ICONIP), 2026. [Code](https://github.com/Kaiden118/Cross-Modality-Conditional-Diffusion-Model)
+- **Lu, Z.,** Huang, M., & He, X. [CMCD: Conditional Diffusion Model for Medical Image Modality Translation](https://github.com/Kaiden118/Cross-Modality-Conditional-Diffusion-Model). International Conference on Neural Information Processing (ICONIP), 2026.
 - Fan, S., **Lu, Z.,** Yan, Z., & Hu, L. [Interactions of Three Berberine Mid-Chain Fatty Acid Salts with Bovine Serum Albumin (BSA): Spectroscopic Analysis and Molecular Docking](https://doi.org/10.1016/j.ijbiomac.2024.133370). International Journal of Biological Macromolecules, 274, 133370, 2024.
 
 ## Honors & Competitions
