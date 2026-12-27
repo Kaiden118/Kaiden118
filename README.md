@@ -25,9 +25,9 @@ Checks what **LLM agents** claim about the medical image classifiers they build,
 
 `Python` `PyTorch` `LLM Agents` `Computer Vision` `Medical Imaging`
 
-### [SCOPE-MRI | Shot-Grouped Conformal Physics-Aligned Evaluation for MRI Reconstruction](https://github.com/Kaiden118/Shot-Grouped-Conformal-Physics-Aligned-Evaluation-for-MRI-Reconstruction)
+### [SCOPE-MRI | When Does Measurement-Domain Holdout Improve Quality Control for MRI Reconstruction?](https://github.com/Kaiden118/Shot-Grouped-Conformal-Physics-Aligned-Evaluation-for-MRI-Reconstruction)
 
-Built a ground-truth-free evaluation, per-case solver selection, and conformal abstention framework for accelerated multi-coil MRI under motion, combining **TV-anchored pose alignment**, **shot-grouped mid-band SNR-weighted holdout risk**, and **unobservable-subspace SCRC gating**. On **210 multi-regime fastMRI knee scans** with **fastMRI+ lesion ROIs**, it outperformed all ground-truth-free selectors across 10 heterogeneous solvers including `VarNet` and `MoDL` (**0.7720 SSIM**, **31.03 dB PSNR**, **0.7976 lesion ROI SSIM** vs. **0.7554** random holdout and **0.7630** full-DC), and separated real in-vivo motion scans on zero-shot **0.3T M4Raw brain MRI** (**0.7667** vs. **0.6021** holdout risk).
+Built a reference-free quality control and Split CRC abstention framework for multi-coil MRI under motion, comparing a zero-holdout baseline (`GD`: gradient entropy + `Full-DC`), pose-aligned k-space holdout (`Shot-Holdout`), and image-domain fold disagreement (`Infold-ImgStd`). Across **249 fastMRI knee volumes** (50 blind), **fastMRI+ lesion ROIs**, pretrained **12-cascade NYU `VarNet`**, and **65 `0.3T` M4Raw brain scans**, holdout improves `MoCo-VarNet` on 1D-matched motion (**0.1221 vs. 0.1461** `FailAURC`; selective gating cuts `ALL-8` to **0.1505** at **27.5%** calls) yet reverses under 2D rotation (**−0.0311 → +0.0270** from `0° → 5°`). On `Motion-VarNet`, `GD` matches holdout (**0.1052 vs. 0.1066**) at **~6.6×** lower latency.
 
 `Python` `PyTorch` `MRI Reconstruction` `Conformal Prediction` `Medical Imaging`
 
