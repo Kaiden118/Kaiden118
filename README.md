@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Arthur👋</h1>
 
 <p align="center">
-  Machine Learning &nbsp;·&nbsp; Medical Imaging &nbsp;·&nbsp; Generative AI &nbsp;·&nbsp; Software Engineering
+  Machine Learning &nbsp;·&nbsp; AI for Healthcare &nbsp;·&nbsp; Generative AI &nbsp;·&nbsp; Software Engineering
 </p>
 
 <p align="center">
@@ -12,10 +12,11 @@
 
 ## About
 
-I am a Computer Science master's student at the **University of Southern California**, building software for machine learning and medical imaging. My work includes evidence-grounded verification of LLM-agent repairs to training code, diffusion models for MRI translation, and computer vision systems.
+I'm a Computer Science master's student at the **University of Southern California (USC)**. I enjoy building software and exploring how AI can be made more reliable, trustworthy, and useful in the real world, particularly in healthcare.
 
-- Interested in reliable ML Systems, Trustworthy AI, Healthcare Applications and Generative AI
-- Based in Los Angeles and open to **Summer 2027 Machine Learning / Software Engineering / AI Engineer internships**
+- **Interests:** AI Agents, ML Systems, Generative AI, Medical Imaging, and Software Engineering
+- **Currently exploring:** RAG, Cloud Infrastructure, Medical Imaging and AI Reliability
+- **Open to:** Summer 2027 Software Engineering / AI Engineering / Machine Learning internships
 
 ## Selected Projects
 
