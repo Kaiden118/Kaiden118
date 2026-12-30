@@ -20,9 +20,9 @@ I'm a Computer Science master's student at the **University of Southern Californ
 
 ## Selected Projects
 
-### [RunSleuth | Evidence-Grounded ML Training Failure Diagnosis & Repair Verification](https://github.com/Kaiden118/RunSleuth-Evidence-Grounded-ML-Training-Failure-Diagnosis-and-Repair-Verification)
+### [RunSleuth | Auditing LLM Agents' Claims About the Models They Build](https://github.com/Kaiden118/RunSleuth-Evidence-Grounded-ML-Training-Failure-Diagnosis-and-Repair-Verification)
 
-Checks what **LLM agents** claim about the medical image classifiers they build, against evidence rather than their words. The current study asks whether **AI auditors** can tell when an agent's claim about how its classifier will work on unseen patients or a new hospital is supported: seven LLM agents build classifiers for dermoscopy (HAM10000) and pathology (Camelyon17-WILDS), and held-out sites sealed before any agent ran score every claim. Earlier work verified agents' repairs of training code: on a test split of **180 repairs** by five LLM agents, it accepted **0 of 16** wrong repairs and rejected **0 of 164** correct ones (preliminary until a blind review of the labels).
+Can you trust what an **LLM agent** says about the model it built? Seven agents wrote **196 training programs** for medical images and predicted how each model would do at an unseen hospital or image source. Two LLM readers judged **49%** of those claims unsupported; an **AI auditor** still passed about half of them. On sealed data, **17%** of the programs materially overstated their accuracy.
 
 `Python` `PyTorch` `LLM Agents` `Computer Vision` `Medical Imaging`
 
