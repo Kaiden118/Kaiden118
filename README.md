@@ -22,7 +22,7 @@ I'm a Computer Science master's student at the **University of Southern Californ
 
 ### [RunSleuth | Auditing LLM Agents' Claims About the Models They Build](https://github.com/Kaiden118/RunSleuth-Evidence-Grounded-ML-Training-Failure-Diagnosis-and-Repair-Verification)
 
-Can you trust what an **LLM agent** says about the model it built? Seven agents wrote **196 training programs** for medical images and predicted how each model would do at an unseen hospital or image source. Two LLM readers judged **49%** of those claims unsupported; an **AI auditor** still passed about half of them. On sealed data, **17%** of the programs materially overstated their accuracy.
+An LLM agent that builds a medical image classifier also says how well it will work at a hospital it never saw. This study tests those claims. Seven LLM agents wrote **196 training programs** for pathology (Camelyon17-WILDS) and dermoscopy (HAM10000), with one hospital or image source sealed before any agent ran. Two LLM readers found that **87 of 179** claims about the unseen site (49%) lacked support in the agent's own evidence, and an **AI auditor** (Claude Sonnet 5.6) reading the code and log still passed **47 of those 87**. On the sealed data, **34 of 196** programs (17%) materially overstated their accuracy. An earlier study verified agents' repairs of training code: of **180 repairs**, it accepted **0 of 16** wrong ones, rejected **0 of 164** correct ones, and sent 44 to human review (preliminary until a blind review of the labels).
 
 `Python` `PyTorch` `LLM Agents` `Computer Vision` `Medical Imaging`
 
